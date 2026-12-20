@@ -1,20 +1,83 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# 💍 Saira & Saleem | Nikah Invitation
 
-This contains everything you need to run your app locally.
+<p align="center">
+  <em>Two hearts, one journey, forever together. ❤️</em>
+</p>
 
-View your app in AI Studio: https://ai.studio/apps/5e62a693-ca3f-4ce1-aace-10c08a2edd50
+<p align="center">
+  An elegant and interactive digital Nikah invitation created to celebrate a beautiful beginning.
+</p>
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## ✨ About the Project
 
+Saira & Saleem – Nikah Invitation is a personalized digital wedding invitation website featuring an elegant design, beautiful animations and an interactive visitor experience.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+It transforms a traditional wedding invitation into a memorable digital experience.
+
+## 🌸 Features
+
+- 💌 Interactive envelope-opening animation
+- 🎵 Background wedding music with play/pause controls
+- ✨ Elegant design and smooth animations
+- 📅 Wedding countdown
+- 💍 Personalized Nikah invitation details
+- 📍 Venue information and map
+- 📱 Responsive design for mobile and desktop
+
+## 🛠️ Built With
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
+
+## 🚀 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/saira-saleem-nikah-invitation.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📂 Project Structure
+
+```text
+nikah-invitation/
+├── public/
+│   ├── audio/
+│   └── assets/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── lib/
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## ❤️ A Special Creation
+
+A digital invitation made with love to celebrate the special day of Saira & Saleem.
+
+<p align="center">
+  Made with ❤️ for Saira & Saleem
+</p>
