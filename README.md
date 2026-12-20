@@ -17,6 +17,18 @@ Saira & Saleem – Nikah Invitation is a personalized digital wedding invitation
 
 It transforms a traditional wedding invitation into a memorable digital experience.
 
+
+## 📸 Website Preview
+
+<p align="center">
+  <img src="assets/images/website-preview.png" alt="Saira and Saleem Nikah Invitation Website" width="100%">
+</p>
+
+<p align="center">
+  <em>An elegant digital invitation made with love for Saira & Saleem. ❤️</em>
+</p>
+
+
 ## 🌸 Features
 
 - 💌 Interactive envelope-opening animation
