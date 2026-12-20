@@ -1,0 +1,6 @@
+{
+  "name": "Saira & Saleem — Nikah Invitation",
+  "description": "Royal digital Nikah wedding invitation for Saira & Saleem on Tuesday, 11th May 2027 at Siddharth Hall, Mapusa, Goa. Features an interactive wax-seal envelope opening, scratch-to-reveal date cards, live countdown, timeline, Google Maps directions, and devotional background audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
