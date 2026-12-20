@@ -5,7 +5,7 @@ export interface AudioState {
   trackName: string;
 }
 
-const DEFAULT_TRACK = `${import.meta.env.BASE_URL}assets/aistudio/audio/wedding.mp3`;
+const DEFAULT_TRACK = `${import.meta.env.BASE_URL}audio/wedding.mp3`;
 
 class NasheedAudio {
   private audio: HTMLAudioElement;
