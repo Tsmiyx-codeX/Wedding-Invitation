@@ -27,7 +27,7 @@ export const WEDDING = {
       'https://maps.google.com/maps?q=Siddharth+Hall+Near+St+Anthony+School+Mapusa+Goa+403507&t=&z=16&ie=UTF8&iwloc=&output=embed',
   },
   compliments: {
-    primary: 'Sayed Family, Mattur Family',
+    primary: 'Sayed Family, Mushtur Family',
     secondary: 'Relatives & Friends',
   },
   assets: {
