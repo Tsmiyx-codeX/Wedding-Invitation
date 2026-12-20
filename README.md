@@ -21,7 +21,7 @@ It transforms a traditional wedding invitation into a memorable digital experien
 ## 📸 Website Preview
 
 <p align="center">
-  <img src="images/website-preview.png" alt="Saira and Saleem Nikah Invitation Website" width="100%">
+  <img src="src/assets/images/website-preview.png" alt="Saira and Saleem Nikah Invitation Website" width="100%">
 </p>
 
 <p align="center">
